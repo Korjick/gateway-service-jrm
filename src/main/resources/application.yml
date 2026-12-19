@@ -142,8 +142,8 @@ external:
   redis-host: localhost
   redis-port: 6379
   zipkin-endpoint: http://localhost:9411/api/v2/spans
-  keycloak-url: ${KEYCLOAK_URL:http://keycloak:8080/realms/cloud-java}
-  jwk-set-url: ${JWK_SET_URL:http://keycloak:8080/realms/cloud-java/protocol/openid-connect/certs}
+  keycloak-url: ${KEYCLOAK_URL:http://keycloak:8080/realms/itlab}
+  jwk-set-url: ${JWK_SET_URL:http://keycloak:8080/realms/itlab/protocol/openid-connect/certs}
   loki-url: http://localhost:3100/loki/api/v1/push
 
 management:
